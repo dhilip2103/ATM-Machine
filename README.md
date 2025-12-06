@@ -133,6 +133,12 @@ git clone https://github.com/dhilip2103/ATM-Machine.git
 ATMMain.java
 ```
 
+## 🎯 **Output Screen in Console :**
+
+![ATM Output_Screen.png](ATM%20Output_Screen.png)
+
+
+
 ## 🎯 **Future Enhancements**
 
 * Multiple user accounts
