@@ -142,13 +142,3 @@ ATMMain.java
 * GUI version (JavaFX or Swing)
 
 ---
-
-## 🧑‍💻 **Author**
-
-Dhilip 
-Developer
----
-
-# 🔥 If you want, I can also create logo + badges for GitHub repo!
-
-**README.md upload panna ready-ah iruka macha? Paste pannirla?**
